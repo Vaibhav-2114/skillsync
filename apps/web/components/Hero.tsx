@@ -1,25 +1,27 @@
 export default function Hero() {
   return (
-    <main className="mx-auto flex max-w-7xl items-center px-8 py-7">
-      <div className="grid w-full items-center gap-10 xl:grid-cols-[minmax(0,560px)_minmax(560px,610px)] xl:justify-between">
-        <div className="flex flex-col items-start gap-5 rounded-xl">
-          <div className="flex rounded-md bg-[#EEF2FF] px-2.5 py-1.5">
+    <main className="mx-auto flex max-w-7xl items-center px-8 py-10">
+      <div className="grid w-full items-center gap-6 xl:grid-cols-[minmax(0,560px)_minmax(560px,610px)] xl:justify-between">
+        <div className="relative flex flex-col items-start gap-6 rounded-xl">
+          <div className="flex items-center gap-2 rounded-full border border-[#C7D2FE] bg-[#EEF2FF]/80 px-3 py-1.5">
+            <span className="h-1.5 w-1.5 rounded-full bg-[#4F46E5] shadow-[0_0_0_4px_rgba(79,70,229,0.08)]" />
             <p className="text-[10px] font-semibold leading-[1.45em] text-[#4F46E5]">
               CAREER INTELLIGENCE, BUILT AROUND YOU
             </p>
           </div>
-          <p className="max-w-140 text-[clamp(42px,4vw,52px)] font-semibold leading-[1.12] text-[#172554]">
-            Your Career Journey, Powered by AI.
+          <p className="max-w-140 text-[clamp(46px,5vw,64px)] font-semibold leading-[1.02] tracking-[-0.045em] text-[#172554]">
+            Your Career Journey,
+            <span className="block text-[#4F46E5]">Powered by AI.</span>
           </p>
-          <p className="max-w-130 text-base leading-[1.6] text-[#475569]">
+          <p className="max-w-130 text-[17px] leading-[1.7] text-[#475569]">
             Analyze your resume, discover jobs that match your skills, and
             practice real-world interviews with your personal AI interviewer.
           </p>
           <div className="flex items-start gap-3">
-            <button className="h-11 rounded-lg border border-[#E2E8F0] bg-[#4F46E5] px-5 text-xs font-semibold text-white">
+            <button className="h-12 rounded-lg bg-[#4F46E5] px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(79,70,229,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#4338CA]">
               Get Started Free
             </button>
-            <button className="h-11 rounded-lg border border-[#E2E8F0] bg-white px-5 text-xs font-semibold text-[#0F172A]">
+            <button className="h-12 rounded-lg border border-[#D9E1EC] bg-white px-6 text-sm font-semibold text-[#0F172A] shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C7D2FE]">
               Explore Features
             </button>
           </div>
@@ -27,7 +29,7 @@ export default function Hero() {
             Designed for students, fresh graduates and early-career talent.
           </p>
         </div>
-        <div className="flex w-full flex-col gap-3.5 rounded-2xl border border-[#E2E8F0] bg-white p-5">
+        <div className="flex w-full flex-col gap-3.5 rounded-3xl border border-white bg-white/95 p-5 shadow-[0_30px_80px_rgba(30,41,59,0.12)] ring-1 ring-slate-200/60">
           <div className="flex items-start justify-between">
             <p className="text-[13px] font-semibold leading-[1.45em] text-[#0F172A]">
               Career overview
