@@ -62,7 +62,7 @@ function FeatureIcon({ name }: { name: FeatureIconName }) {
   );
 }
 
-export default function ProductFeatureStory() {
+export default function CareerFeaturesSection() {
   const features = [
     {
       icon: "resume",

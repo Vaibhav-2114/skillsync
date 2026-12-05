@@ -1,4 +1,4 @@
-export default function Hero() {
+export default function HeroSection() {
   return (
     <main className="mx-auto flex max-w-7xl items-center px-8 py-10">
       <div className="grid w-full items-center gap-6 xl:grid-cols-[minmax(0,560px)_minmax(560px,610px)] xl:justify-between">
