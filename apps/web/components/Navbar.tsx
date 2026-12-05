@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const Navbar = () => {
   return (
     <div className="sticky top-0 z-50 h-16 border-b border-slate-200/80 bg-white/90 backdrop-blur-xl">
@@ -27,12 +29,18 @@ const Navbar = () => {
           </ul>
         </nav>
         <div className="flex items-center gap-5">
-          <button className="hidden text-sm font-medium text-slate-600 sm:block">
+          <Link
+            href="/auth"
+            className="hidden text-sm font-medium text-slate-600 sm:block"
+          >
             Sign in
-          </button>
-          <button className="h-10 rounded-lg bg-[#4f46e5] px-5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(79,70,229,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#4338ca]">
+          </Link>
+          <Link
+            href="/auth"
+            className="flex h-10 items-center rounded-lg bg-[#4f46e5] px-5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(79,70,229,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#4338ca]"
+          >
             Get started
-          </button>
+          </Link>
         </div>
       </div>
     </div>
