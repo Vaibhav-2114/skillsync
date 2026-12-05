@@ -9,8 +9,12 @@ type AuthMode = "signIn" | "signUp" | "forgotPassword";
 const inputClassName =
   "h-12 w-full rounded-lg border border-[#D9E1EC] bg-white px-3.5 text-sm text-[#0F172A] outline-none transition placeholder:text-[#94A3B8] focus:border-[#818CF8] focus:ring-4 focus:ring-[#4F46E5]/10";
 
-export default function SkillsyncAuthentication() {
-  const [mode, setMode] = useState<AuthMode>("signIn");
+export default function SkillsyncAuthentication({
+  initialMode = "signIn",
+}: {
+  initialMode?: "signIn" | "signUp";
+}) {
+  const [mode, setMode] = useState<AuthMode>(initialMode);
   const [signUpStep, setSignUpStep] = useState<1 | 2>(1);
   const [signUpDetails, setSignUpDetails] = useState({ name: "", email: "" });
   const [showPassword, setShowPassword] = useState(false);

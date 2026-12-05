@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export default function HeroSection() {
   return (
     <main className="mx-auto flex max-w-7xl items-center px-8 py-10">
@@ -18,12 +20,16 @@ export default function HeroSection() {
             practice real-world interviews with your personal AI interviewer.
           </p>
           <div className="flex items-start gap-3">
-            <button className="h-12 rounded-lg bg-[#4F46E5] px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(79,70,229,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#4338CA]">
+            <Link href="/auth?mode=signUp">
+              <button className="h-12 rounded-lg bg-[#4F46E5] px-6 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(79,70,229,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#4338CA]">
               Get Started Free
             </button>
-            <button className="h-12 rounded-lg border border-[#D9E1EC] bg-white px-6 text-sm font-semibold text-[#0F172A] shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C7D2FE]">
+            </Link>
+            <Link href={"/dashboard"}>
+              <button className="h-12 rounded-lg border border-[#D9E1EC] bg-white px-6 text-sm font-semibold text-[#0F172A] shadow-sm transition-all hover:-translate-y-0.5 hover:border-[#C7D2FE]">
               Explore Features
             </button>
+            </Link>
           </div>
           <p className="text-[11px] leading-[1.45em] text-[#64748B]">
             Designed for students, fresh graduates and early-career talent.

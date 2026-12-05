@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const plans = [
   {
     name: "Free",
@@ -71,9 +73,8 @@ export default function PricingSection() {
               <div className="flex items-start justify-between gap-3">
                 <div>
                   <p
-                    className={`text-[10px] font-bold uppercase tracking-[0.16em] ${
-                      plan.featured ? "text-[#A5B4FC]" : "text-[#4F46E5]"
-                    }`}
+                    className={`text-[10px] font-bold uppercase tracking-[0.16em] ${plan.featured ? "text-[#A5B4FC]" : "text-[#4F46E5]"
+                      }`}
                   >
                     {plan.audience}
                   </p>
@@ -88,9 +89,8 @@ export default function PricingSection() {
                 )}
               </div>
               <p
-                className={`mt-3 text-[12px] leading-[1.65] ${
-                  plan.featured ? "text-[#CBD5E1]" : "text-[#64748B]"
-                }`}
+                className={`mt-3 text-[12px] leading-[1.65] ${plan.featured ? "text-[#CBD5E1]" : "text-[#64748B]"
+                  }`}
               >
                 {plan.description}
               </p>
@@ -98,15 +98,13 @@ export default function PricingSection() {
                 {plan.features.map((feature) => (
                   <li
                     key={feature}
-                    className={`flex items-start gap-2.5 text-[11px] leading-[1.5] ${
-                      plan.featured ? "text-[#E2E8F0]" : "text-[#475569]"
-                    }`}
+                    className={`flex items-start gap-2.5 text-[11px] leading-[1.5] ${plan.featured ? "text-[#E2E8F0]" : "text-[#475569]"
+                      }`}
                   >
                     <span
                       aria-hidden="true"
-                      className={`font-semibold ${
-                        plan.featured ? "text-[#A5B4FC]" : "text-[#4F46E5]"
-                      }`}
+                      className={`font-semibold ${plan.featured ? "text-[#A5B4FC]" : "text-[#4F46E5]"
+                        }`}
                     >
                       ✓
                     </span>
@@ -114,15 +112,17 @@ export default function PricingSection() {
                   </li>
                 ))}
               </ul>
-              <button
-                className={
-                  plan.featured
-                    ? "mt-6 h-11 rounded-lg bg-white px-4 text-xs font-semibold text-[#172554] transition-colors hover:bg-[#EEF2FF]"
-                    : "mt-6 h-11 rounded-lg border border-[#D9E1EC] bg-white px-4 text-xs font-semibold text-[#172554] transition-colors hover:border-[#A5B4FC] hover:bg-[#FAFAFF]"
-                }
-              >
-                {plan.action} <span aria-hidden="true">→</span>
-              </button>
+              <Link href="/auth?mode=signUp">
+                <button
+                  className={
+                    plan.featured
+                      ? "mt-6 h-11 rounded-lg bg-white w-full px-4 text-xs font-semibold text-[#172554] transition-colors hover:bg-[#EEF2FF]"
+                      : "mt-6 h-11 rounded-lg border w-full border-[#D9E1EC] bg-white px-4 text-xs font-semibold text-[#172554] transition-colors hover:border-[#A5B4FC] hover:bg-[#FAFAFF]"
+                  }
+                >
+                  {plan.action} <span aria-hidden="true">→</span>
+                </button>
+              </Link>
             </article>
           ))}
         </div>

@@ -36,7 +36,7 @@ const Navbar = () => {
             Sign in
           </Link>
           <Link
-            href="/auth"
+            href="/auth?mode=signUp"
             className="flex h-10 items-center rounded-lg bg-[#4f46e5] px-5 text-sm font-semibold text-white shadow-[0_8px_20px_rgba(79,70,229,0.22)] transition-all hover:-translate-y-0.5 hover:bg-[#4338ca]"
           >
             Get started
