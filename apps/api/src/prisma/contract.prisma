@@ -1,0 +1,25 @@
+// use prisma-8
+
+model User {
+  id            Uuid                     @id @default(autoincrement())
+  name          String
+  email         String                  @unique
+  password      String
+  createdAt     DateTime                @default(now()) @onCreate(now())
+  updatedAt     temporal.UpdatedAt  
+}
+
+enum Profile {
+  Student
+  Recent graduate
+  Working professional
+  Career switcher
+}
+
+model userAcademicDetails {
+  id                 Int           @id @default(autoincrement())
+  Carrier_Profile    Profile       @default(Profile)
+  Education          String?
+  Carrier_Goals      String?
+
+}
